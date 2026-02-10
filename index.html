@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>ShopMaster Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <input id="busqueda" placeholder="Buscar producto">
+        <button onclick="buscarProductos()">Buscar</button>
+
+        <select id="categorias" onchange="filtrarCategoria(this.value)">
+            <option value="">Todas las categorías</option>
+        </select>
+    </header>
+
+    <main>
+        <table>
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Foto</th>
+                    <th>Título</th>
+                    <th>Precio</th>
+                    <th>Categoría</th>
+                    <th>Acciones</th>
+                </tr>
+            </thead>
+            <tbody id="tablaProductos"></tbody>
+        </table>
+    </main>
+
+    <footer>
+        <button onclick="anteriorPagina()">Anterior</button>
+        <button onclick="siguientePagina()">Siguiente</button>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>

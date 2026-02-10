@@ -1,0 +1,27 @@
+body {
+    font-family: Arial;
+    margin: 20px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: 1px solid #ccc;
+    padding: 8px;
+}
+
+img {
+    width: 50px;
+}
+
+header {
+    margin-bottom: 20px;
+}
+
+button {
+    margin: 5px;
+}
