@@ -6,32 +6,42 @@
     <title>ShopMaster Dashboard</title>
     <link rel="stylesheet" href="styles.css">
 </head>
+
 <body>
 
+    <h2>Panel de Administración - ShopMaster</h2>
+
     <header>
-        <input id="busqueda" placeholder="Buscar producto">
+        <input id="busqueda" placeholder="Buscar producto...">
         <button onclick="buscarProductos()">Buscar</button>
 
-        <select id="categorias" onchange="filtrarCategoria(this.value)">
-            <option value="">Todas las categorías</option>
+        <select id="categorias"></select>
+
+        <select id="orden">
+            <option value="">Ordenar</option>
+            <option value="title-asc">Título A-Z</option>
+            <option value="title-desc">Título Z-A</option>
+            <option value="price-asc">Precio menor</option>
+            <option value="price-desc">Precio mayor</option>
         </select>
+
+        <button onclick="aplicarOrden()">Ordenar</button>
+        <button onclick="location.href='agregar.html'">Nuevo Producto</button>
     </header>
 
-    <main>
-        <table>
-            <thead>
-                <tr>
-                    <th>ID</th>
-                    <th>Foto</th>
-                    <th>Título</th>
-                    <th>Precio</th>
-                    <th>Categoría</th>
-                    <th>Acciones</th>
-                </tr>
-            </thead>
-            <tbody id="tablaProductos"></tbody>
-        </table>
-    </main>
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Foto</th>
+                <th>Título</th>
+                <th>Precio</th>
+                <th>Categoría</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tablaProductos"></tbody>
+    </table>
 
     <footer>
         <button onclick="anteriorPagina()">Anterior</button>
